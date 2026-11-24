@@ -1,0 +1,6 @@
+{
+  "name": "Taskflow",
+  "description": "Full-stack To-Do and task management workspace powered by React, Tailwind CSS, and Supabase with real-time sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
