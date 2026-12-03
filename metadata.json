@@ -1,6 +1,12 @@
 {
   "name": "Taskflow",
-  "description": "Full-stack To-Do and task management workspace powered by React, Tailwind CSS, and Supabase with real-time sync.",
+  "description": "To-Do and task management workspace powered by React and Tailwind CSS. Tasks are stored locally in your browser.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }
+
+
+
+
+
+
