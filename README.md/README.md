@@ -37,3 +37,18 @@ npm run lint     # type-check with tsc --noEmit
 ## Deploy
 
 The app is deployed on Vercel from the `main` branch. No environment variables are needed — there is no backend or third-party service to configure.
+
+## Activity 06 — Git and GitHub Practical Implementation
+
+This section was added as part of REVA Portfolio Building Activity 06 to demonstrate the Git and GitHub workflow:
+
+- `git clone` — get a copy of the repository (here, the repository was opened and worked on in the GitHub web UI).
+- `git status` — check which files have changed before staging.
+- `git add` — stage the edited README for the next commit.
+- `git commit -m "Update project"` — save the staged change with a clear message.
+- `git push` — publish the commit to the feature branch on GitHub.
+- `git pull` — fetch and merge the latest changes from the remote branch before continuing work.
+- `git branch` — list and create branches, such as `feature/activity-06-git-demo`.
+- `git switch` — move between `main` and the feature branch.
+- `git merge` — merge the feature branch into `main` through a pull request.
+- `git log` — review the commit history, including the branch and merge commits.
